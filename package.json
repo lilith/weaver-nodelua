@@ -56,9 +56,9 @@
     "karma-requirejs": "~0.1.0",
     "karma-coffee-preprocessor": "~0.1.0",
     "karma-phantomjs-launcher": "~0.1.0",
-    "karma": "~0.10.4",
-    "grunt-karma": "~0.6.2",
+    "karma": "~6.4.4",
+    "grunt-karma": "~4.0.2",
     "karma-coverage": "~0.1.0",
-    "shelljs": "~0.2.6"
+    "shelljs": "~0.10.0"
   }
 }
